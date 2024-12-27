@@ -8,7 +8,7 @@ A Python package for managing and visualizing interval tree structures with AST 
 - [Visualization Guide](Visualization.md)
 
 ## Documentation
-- [API Reference](./docs/API_REFERENCE.md)
+- [API Reference](kairos-xx/tree-interval/Installation.md)
 - [AST Reference](../docs/AST_REFERENCE.md)
 - [Rich Printer Guide](../docs/RICH_PRINTER.md)
 
