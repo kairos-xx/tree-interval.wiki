@@ -8,7 +8,7 @@ A Python package for managing and visualizing interval tree structures with AST 
 - [Visualization Guide](Visualization.md)
 
 ## Documentation
-- [API Reference](../tree/master/docs/Installation.md)
+- [API Reference](../tree/master/docs/API_REFERENCE.md)
 - [AST Reference](../docs/AST_REFERENCE.md)
 - [Rich Printer Guide](../docs/RICH_PRINTER.md)
 
