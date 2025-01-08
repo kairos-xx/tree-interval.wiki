@@ -12,9 +12,9 @@ A powerful Python package for managing, analyzing and visualizing tree structure
 - **Flexible Node Search**: Parent, child and sibling search with custom predicates
 
 ## Navigation
-- [Installation Guide](Installation.md)
-- [Core Components](Core-Components.md)
-- [Visualization Guide](Visualization.md)
+- [Installation Guide](wiki/Installation.md)
+- [Core Components](wiki/Core-Components.md)
+- [Visualization Guide](wiki/Visualization.md)
 
 ## Documentation
 - [API Reference](../tree/master/docs/API_REFERENCE.md)
